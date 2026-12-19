@@ -4054,66 +4054,7 @@ body > .detail-navigation-bar {
     margin: 0;
 }
 
-/* 4. About Me Recruiter Snapshot Card (Replaces Duplicate Profile Photo) */
-.about-snapshot-card {
-    background-color: var(--bg-canvas);
-    border: 1px solid var(--border-subtle);
-    border-top: 4px solid var(--amber);
-    border-radius: var(--radius-md);
-    padding: 20px;
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-    box-shadow: var(--shadow-subtle);
-}
-
-.about-snapshot-item {
-    display: flex;
-    align-items: flex-start;
-    gap: 11px;
-    padding-bottom: 10px;
-    border-bottom: 1px solid var(--border-subtle);
-}
-
-.about-snapshot-item:last-child {
-    padding-bottom: 0;
-    border-bottom: none;
-}
-
-.about-snapshot-icon {
-    width: 34px;
-    height: 34px;
-    border-radius: 8px;
-    background-color: var(--charcoal);
-    color: var(--amber);
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 0.9rem;
-    flex-shrink: 0;
-}
-
-.about-snapshot-icon i {
-    color: var(--amber) !important;
-    line-height: 1;
-}
-
-.about-snapshot-item strong {
-    display: block;
-    font-size: 0.88rem;
-    color: var(--charcoal);
-    line-height: 1.3;
-}
-
-.about-snapshot-item span {
-    display: block;
-    font-size: 0.78rem;
-    color: var(--charcoal-muted);
-    line-height: 1.4;
-    margin-top: 2px;
-}
-
-/* 5. Meta Coursera Cert Badge & Non-Clickable Project Pill */
+/* 4. Meta Coursera Cert Badge & Non-Clickable Project Pill */
 .cert-issuer-badge.meta i { color: #0081FB; }
 
 .project-bar-card.project-coming-soon {
