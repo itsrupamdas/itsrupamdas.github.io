@@ -3589,6 +3589,691 @@ section:hover {
     }
 }
 
+/* ==========================================================================
+   TOOL SHOWCASE PROOF STRIPS, FILE CARDS, BADGES & FOOTER (60-30-10 System)
+   ========================================================================== */
+.detail-card-header h2 i {
+    color: var(--amber);
+    margin-right: 8px;
+}
+
+.detail-section-intro {
+    font-size: 0.95rem;
+    color: var(--charcoal-secondary);
+    line-height: 1.65;
+    margin: 0;
+}
+
+.proof-slot-frame {
+    background: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+    box-shadow: var(--shadow-subtle);
+    transition: var(--transition);
+}
+
+.proof-slot-bar {
+    background: var(--bg-subtle);
+    padding: 10px 16px;
+    border-bottom: 1px solid var(--border-subtle);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.84rem;
+    font-weight: var(--weight-bold);
+    color: var(--charcoal);
+}
+
+.proof-slot-bar span i {
+    color: var(--amber);
+    margin-right: 6px;
+}
+
+.proof-slot-badge {
+    font-size: 0.7rem;
+    font-weight: var(--weight-bold);
+    padding: 3px 9px;
+    border-radius: 4px;
+    background: var(--charcoal);
+    color: #FFFFFF;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+}
+
+.proof-slot-badge-verified {
+    background: #107C41;
+    color: #FFFFFF;
+}
+
+.proof-slot-body {
+    padding: 24px 20px;
+    text-align: center;
+    background: var(--bg-canvas);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-height: 140px;
+}
+
+.proof-slot-body i {
+    font-size: 1.85rem;
+    color: var(--amber);
+    opacity: 0.9;
+}
+
+.proof-slot-body strong {
+    font-size: 0.92rem;
+    color: var(--charcoal);
+}
+
+.proof-slot-body p {
+    font-size: 0.83rem;
+    color: var(--charcoal-secondary);
+    max-width: 540px;
+    margin: 0;
+}
+
+/* Compact Horizontally Scrollable Raw Proof Strip */
+.proof-scroll-strip {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 14px;
+    background: var(--bg-canvas);
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+}
+
+.proof-scroll-strip::-webkit-scrollbar {
+    height: 6px;
+}
+
+.proof-scroll-strip::-webkit-scrollbar-track {
+    background: var(--border-subtle);
+    border-radius: 4px;
+}
+
+.proof-scroll-strip::-webkit-scrollbar-thumb {
+    background: var(--charcoal-light);
+    border-radius: 4px;
+}
+
+.proof-scroll-strip::-webkit-scrollbar-thumb:hover {
+    background: var(--amber);
+}
+
+.proof-raw-item {
+    flex: 0 0 auto;
+    height: 175px;
+    border-radius: 6px;
+    border: 1px solid var(--border-subtle);
+    background: var(--charcoal);
+    overflow: hidden;
+    position: relative;
+    box-shadow: var(--shadow-subtle);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.proof-raw-item:hover {
+    border-color: var(--amber);
+}
+
+.proof-raw-item img,
+.proof-raw-item video {
+    height: 100%;
+    width: auto;
+    max-width: none;
+    display: block;
+    object-fit: contain;
+}
+
+.proof-raw-tag {
+    position: absolute;
+    bottom: 5px;
+    left: 5px;
+    background: rgba(31, 31, 31, 0.86);
+    color: #FFFFFF;
+    font-size: 0.65rem;
+    font-weight: var(--weight-bold);
+    padding: 2px 6px;
+    border-radius: 3px;
+    pointer-events: none;
+    line-height: 1.3;
+}
+
+/* Downloadable Proof File Card (.xlsx, .pdf, etc.) inside .proof-scroll-strip */
+.proof-file-item {
+    flex: 0 0 auto;
+    height: 175px;
+    min-width: 220px;
+    max-width: 250px;
+    border-radius: 6px;
+    border: 1px solid var(--border-subtle);
+    background: var(--bg-card);
+    padding: 16px;
+    box-shadow: var(--shadow-subtle);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 8px;
+    text-decoration: none;
+    color: var(--charcoal);
+    transition: var(--transition);
+}
+
+.proof-file-item:hover {
+    border-color: var(--amber);
+    background: var(--bg-subtle);
+    transform: translateY(-2px);
+}
+
+.proof-file-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: var(--radius-sm);
+    background-color: rgba(16, 124, 65, 0.12);
+    color: #107C41;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+}
+
+.proof-file-title {
+    font-size: 0.84rem;
+    font-weight: var(--weight-bold);
+    color: var(--charcoal);
+    line-height: 1.35;
+}
+
+.proof-file-meta {
+    font-size: 0.72rem;
+    font-weight: var(--weight-bold);
+    color: var(--amber-dark);
+    background-color: var(--amber-soft);
+    border: 1px solid var(--amber-border);
+    padding: 2px 10px;
+    border-radius: var(--radius-full);
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+/* Connect Badge & Shared Footer */
+.connect-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    background-color: var(--amber-soft);
+    color: var(--charcoal);
+    border: 1px solid var(--amber-border);
+    font-size: 0.78rem;
+    font-weight: var(--weight-bold);
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    padding: 5px 14px;
+    border-radius: var(--radius-full);
+    margin-bottom: 10px;
+}
+
+.connect-badge i {
+    color: var(--amber-dark);
+}
+
+footer {
+    background-color: var(--bg-subtle);
+    border-top: 1px solid var(--border-subtle);
+    padding: 28px 0;
+    text-align: center;
+    font-size: 0.9rem;
+    color: var(--charcoal-secondary);
+}
+
+footer p {
+    margin: 4px 0;
+}
+
+footer a {
+    color: var(--charcoal);
+    font-weight: var(--weight-bold);
+    text-decoration: underline;
+    text-decoration-color: var(--amber-border);
+    text-underline-offset: 3px;
+}
+
+footer a:hover {
+    color: var(--amber-dark);
+    text-decoration-color: var(--amber);
+}
+
+/* ==========================================================================
+   TOOL FEATURE-UNDERSTANDING CARDS (NO WORKFLOW STEPS)
+   ========================================================================== */
+.feature-understanding-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 18px;
+}
+
+.feature-understanding-card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-sm);
+    padding: 18px 20px;
+    box-shadow: var(--shadow-subtle);
+    transition: border-color 0.2s ease;
+}
+
+.feature-understanding-card:hover {
+    border-color: var(--amber);
+}
+
+.feature-card-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.feature-card-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.feature-icon-chip {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    background-color: var(--charcoal);
+    color: var(--amber);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.9rem;
+    flex-shrink: 0;
+}
+
+.feature-card-title h4 {
+    margin: 0;
+    font-size: 1.04rem;
+    font-weight: var(--weight-bold);
+    color: var(--charcoal);
+}
+
+.feature-role-badge {
+    font-size: 0.72rem;
+    font-weight: var(--weight-bold);
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    padding: 3px 10px;
+    border-radius: var(--radius-full);
+    background-color: var(--amber-soft);
+    color: var(--amber-dark);
+    border: 1px solid var(--amber-border);
+}
+
+.feature-what-desc {
+    margin: 0 0 12px 0;
+    font-size: 0.91rem;
+    color: var(--charcoal-secondary);
+    line-height: 1.6;
+}
+
+.feature-thinking-box {
+    background-color: var(--bg-subtle);
+    border-left: 4px solid var(--amber);
+    border-radius: 6px;
+    padding: 12px 15px;
+    margin-bottom: 12px;
+}
+
+.feature-thinking-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.76rem;
+    font-weight: var(--weight-bold);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--amber-dark);
+    margin-bottom: 4px;
+}
+
+.feature-thinking-box p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: var(--charcoal);
+    line-height: 1.6;
+}
+
+/* ==========================================================================
+   PHASE 1 AUDIT POLISH: UNIFIED DETAIL TOP BAR, HERO FIT, SNAPSHOT & BADGES
+   ========================================================================== */
+
+/* 1. Unified Top Sticky Return Bar for Skill & Case Study Pages */
+body > .detail-navigation-bar {
+    position: sticky;
+    top: 0;
+    z-index: 120;
+    background-color: rgba(250, 247, 242, 0.96);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-top: none;
+    border-bottom: 1px solid var(--border-subtle);
+    margin-top: 0;
+    padding: 12px 0;
+    display: block;
+}
+
+.detail-nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.btn-back-portfolio {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 16px;
+    border-radius: var(--radius-full);
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    color: var(--charcoal);
+    font-size: 0.85rem;
+    font-weight: var(--weight-bold);
+    text-decoration: none;
+    box-shadow: var(--shadow-subtle);
+    transition: var(--transition);
+}
+
+.btn-back-portfolio:hover {
+    border-color: var(--amber);
+    color: var(--amber-dark);
+    transform: translateX(-2px);
+}
+
+.btn-back-portfolio i {
+    color: var(--amber);
+    font-size: 0.82rem;
+}
+
+.detail-nav-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 6px 14px;
+    border-radius: var(--radius-full);
+    background-color: var(--amber-soft);
+    border: 1px solid var(--amber-border);
+    color: var(--charcoal);
+    font-size: 0.8rem;
+    font-weight: var(--weight-bold);
+}
+
+.detail-nav-badge i {
+    color: var(--amber-dark);
+}
+
+/* 2. Desktop Hero Fit (Keep All 4 Specialty Badges on One Row) */
+.header-content {
+    max-width: 860px;
+}
+
+.specialty {
+    font-size: 0.85rem;
+    padding: 6px 14px;
+}
+
+/* 3. Brand Name Stamp on Client Page (Replaces Duplicate H1) */
+.brand-stamp-title {
+    font-size: 2.3rem;
+    font-weight: var(--weight-bold);
+    color: var(--charcoal);
+    letter-spacing: -0.5px;
+    line-height: 1.2;
+    margin: 0;
+}
+
+/* 4. About Me Recruiter Snapshot Card (Replaces Duplicate Profile Photo) */
+.about-snapshot-card {
+    background-color: var(--bg-canvas);
+    border: 1px solid var(--border-subtle);
+    border-top: 4px solid var(--amber);
+    border-radius: var(--radius-md);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    box-shadow: var(--shadow-subtle);
+}
+
+.about-snapshot-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 11px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.about-snapshot-item:last-child {
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+.about-snapshot-icon {
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+    background-color: var(--charcoal);
+    color: var(--amber);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.9rem;
+    flex-shrink: 0;
+}
+
+.about-snapshot-icon i {
+    color: var(--amber) !important;
+    line-height: 1;
+}
+
+.about-snapshot-item strong {
+    display: block;
+    font-size: 0.88rem;
+    color: var(--charcoal);
+    line-height: 1.3;
+}
+
+.about-snapshot-item span {
+    display: block;
+    font-size: 0.78rem;
+    color: var(--charcoal-muted);
+    line-height: 1.4;
+    margin-top: 2px;
+}
+
+/* 5. Meta Coursera Cert Badge & Non-Clickable Project Pill */
+.cert-issuer-badge.meta i { color: #0081FB; }
+
+.project-bar-card.project-coming-soon {
+    cursor: default;
+    opacity: 0.86;
+}
+
+.project-bar-card.project-coming-soon:hover {
+    transform: none;
+    border-color: var(--border-subtle);
+    box-shadow: var(--shadow-subtle);
+}
+
+.project-status-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 12px;
+    border-radius: var(--radius-full);
+    background-color: var(--bg-subtle);
+    border: 1px solid var(--border-subtle);
+    color: var(--charcoal-muted);
+    font-size: 0.76rem;
+    font-weight: var(--weight-bold);
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    white-space: nowrap;
+}
+
+/* 6. Client Audit Form WhatsApp Action & Error State */
+.btn-whatsapp-direct {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 20px;
+    border-radius: var(--radius-full);
+    background-color: #15803D;
+    color: #FFFFFF;
+    font-size: 0.9rem;
+    font-weight: var(--weight-bold);
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.btn-whatsapp-direct:hover {
+    background-color: #166534;
+    transform: translateY(-1px);
+}
+
+.success-cta-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.form-feedback.error {
+    margin-top: 14px;
+    padding: 12px 14px;
+    border-radius: var(--radius-sm);
+    background-color: #FEF2F2;
+    border: 1px solid #FECACA;
+    color: #991B1B;
+    font-size: 0.86rem;
+    line-height: 1.5;
+}
+
+.form-feedback.error a {
+    color: #15803D;
+    font-weight: var(--weight-bold);
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    header {
+        padding-top: 26px;
+    }
+
+    .header-content {
+        gap: 10px;
+        padding-bottom: 24px;
+    }
+
+    .profile-img {
+        width: 98px;
+        height: 98px;
+    }
+
+    header h1 {
+        font-size: 2rem;
+    }
+
+    .tagline {
+        font-size: 0.96rem;
+    }
+
+    .specialties {
+        gap: 6px;
+    }
+
+    .specialty {
+        font-size: 0.76rem;
+        padding: 4px 10px;
+    }
+
+    #clock-widget {
+        font-size: 0.78rem;
+        padding: 4px 12px;
+    }
+
+    .hero-cta-wrapper {
+        margin-top: 8px;
+    }
+
+    .hero-coffee-btn {
+        font-size: 0.88rem;
+        padding: 10px 18px;
+        white-space: nowrap;
+    }
+
+    .detail-card-header {
+        padding: 18px 20px;
+    }
+
+    .detail-card-body {
+        padding: 20px;
+    }
+
+    .feature-understanding-card {
+        padding: 15px 14px;
+    }
+
+    .proof-raw-item {
+        height: 150px;
+    }
+
+    .proof-file-item {
+        height: 150px;
+        min-width: 195px;
+        padding: 12px;
+    }
+
+    body > .detail-navigation-bar {
+        padding: 10px 0;
+    }
+
+    .btn-back-portfolio {
+        padding: 6px 12px;
+        font-size: 0.8rem;
+    }
+
+    .detail-nav-badge {
+        padding: 5px 10px;
+        font-size: 0.74rem;
+    }
+}
+
+
 
 
 

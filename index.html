@@ -21,6 +21,18 @@
     <!-- Calendly Popup Widget Assets -->
     <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
     <script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
+
+    <!-- Favicon & Social Sharing (Open Graph / Twitter) -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://itsrupamdas.github.io/">
+    <meta property="og:title" content="Rupam Das | Social Media Marketer & Meta Ads Specialist">
+    <meta property="og:description" content="Official portfolio of Rupam Das - Social Media Marketer, Meta Ads Specialist & AI Automation Enthusiast.">
+    <meta property="og:image" content="https://itsrupamdas.github.io/assets/og-preview.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Rupam Das | Social Media Marketer & Meta Ads Specialist">
+    <meta name="twitter:description" content="Official portfolio of Rupam Das - Social Media Marketer, Meta Ads Specialist & AI Automation Enthusiast.">
+    <meta name="twitter:image" content="https://itsrupamdas.github.io/assets/og-preview.png">
 </head>
 <body>
 
@@ -46,7 +58,10 @@
         <div class="header-content container">
             <!-- Profile Photo with Signature 10% Amber Border -->
             <div class="avatar-wrapper">
-                <img src="profile.png" alt="Rupam Das" class="profile-img">
+                <picture>
+                    <source srcset="profile.webp" type="image/webp">
+                    <img src="profile.jpg" alt="Rupam Das" class="profile-img" width="136" height="136">
+                </picture>
             </div>
 
             <!-- Name Stamp -->
@@ -75,16 +90,16 @@
 
             <!-- Contact / Social Links -->
             <div class="contact-icons">
-                <a href="https://www.linkedin.com/in/itsrupamdas/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                <a href="https://www.facebook.com/consultwithrupam/" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
-                <a href="https://www.instagram.com/consultwithrupam/" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
-                <a href="https://wa.me/8801715999862" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                <a href="https://www.linkedin.com/in/itsrupamdas/" target="_blank" rel="noopener noreferrer" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://www.facebook.com/consultwithrupam/" target="_blank" rel="noopener noreferrer" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/consultwithrupam/" target="_blank" rel="noopener noreferrer" title="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://wa.me/8801715999862" target="_blank" rel="noopener noreferrer" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
                 <a href="mailto:mail.dasrupam@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
             </div>
 
             <!-- Schedule Intro Call Button -->
             <div class="hero-cta-wrapper">
-                <a href="https://calendly.com/rupamdas/coffee-chat" target="_blank" class="btn-primary hero-coffee-btn" onclick="Calendly.initPopupWidget({url: 'https://calendly.com/rupamdas/coffee-chat?hide_landing_page_details=1&primary_color=f2a93b'});return false;">
+                <a href="https://calendly.com/rupamdas/coffee-chat" target="_blank" rel="noopener noreferrer" class="btn-primary hero-coffee-btn" onclick="Calendly.initPopupWidget({url: 'https://calendly.com/rupamdas/coffee-chat?hide_landing_page_details=1&primary_color=f2a93b'});return false;">
                     <i class="fas fa-calendar-alt"></i> Schedule an Intro Call (15 Min)
                 </a>
             </div>
@@ -118,9 +133,34 @@
             </div>
 
             <div class="about-grid">
-                <div class="about-photo-card">
-                    <div class="about-photo-frame">
-                        <img src="profile.png" alt="Rupam Das Portrait" class="about-photo">
+                <div class="about-snapshot-card">
+                    <div class="about-snapshot-item">
+                        <span class="about-snapshot-icon"><i class="fab fa-meta"></i></span>
+                        <div>
+                            <strong>Meta Official Certification</strong>
+                            <span>Coursera strategic foundation + advanced Meta Ads</span>
+                        </div>
+                    </div>
+                    <div class="about-snapshot-item">
+                        <span class="about-snapshot-icon"><i class="fas fa-wand-magic-sparkles"></i></span>
+                        <div>
+                            <strong>Human Strategy + AI Execution</strong>
+                            <span>Content calendars, Canva systems &amp; Google Flow video ads</span>
+                        </div>
+                    </div>
+                    <div class="about-snapshot-item">
+                        <span class="about-snapshot-icon"><i class="fas fa-code"></i></span>
+                        <div>
+                            <strong>Technical E-Commerce Stack</strong>
+                            <span>WordPress vibe coding, GTM, Meta Pixel &amp; Catalog Ads</span>
+                        </div>
+                    </div>
+                    <div class="about-snapshot-item">
+                        <span class="about-snapshot-icon"><i class="fas fa-globe"></i></span>
+                        <div>
+                            <strong>Remote &amp; Global Ready</strong>
+                            <span>2+ years client delivery &bull; Available full-time or contract</span>
+                        </div>
                     </div>
                 </div>
 
@@ -313,8 +353,8 @@
                     <div class="col-header">
                         <div class="col-icon"><i class="fas fa-briefcase"></i></div>
                         <div class="col-title-group">
-                            <h3>Tool</h3>
-                            <span class="col-subhint"><i class="fas fa-info-circle"></i> Click to inspect tool workflow</span>
+                            <h3>Tools</h3>
+                            <span class="col-subhint"><i class="fas fa-info-circle"></i> Click to inspect features &amp; proof</span>
                         </div>
                     </div>
                     <div class="tools-capsule-list">
@@ -343,12 +383,12 @@
                             <span class="tool-name">Google Sheets / Excel</span>
                             <span class="item-arrow"><i class="fas fa-arrow-right"></i></span>
                         </a>
-                        <a href="ai-generated-content.html" class="tool-interactive-btn">
+                        <a href="google-flow.html" class="tool-interactive-btn">
                             <div class="tool-capsule-icon flow"><img src="assets/google_flow_logo.svg" alt="Google Flow Logo"></div>
                             <span class="tool-name">Google Flow</span>
                             <span class="item-arrow"><i class="fas fa-arrow-right"></i></span>
                         </a>
-                        <a href="ai-generated-content.html" class="tool-interactive-btn">
+                        <a href="antigravity.html" class="tool-interactive-btn">
                             <div class="tool-capsule-icon antigravity"><img src="assets/antigravity_logo.png" alt="Antigravity Logo"></div>
                             <span class="tool-name">Antigravity</span>
                             <span class="item-arrow"><i class="fas fa-arrow-right"></i></span>
@@ -391,8 +431,8 @@
                     <div class="project-arrow"><i class="fas fa-arrow-right"></i></div>
                 </a>
 
-                <!-- Project 3: Musical Instruments & Accessories Business (Blank for now) -->
-                <div class="project-bar-card">
+                <!-- Project 3: Musical Instruments & Accessories Business -->
+                <div class="project-bar-card project-coming-soon" aria-label="Case Study 03: Social Strategy and Growth (In Progress)">
                     <div class="project-bar-left">
                         <div class="project-icon-box"><i class="fas fa-guitar"></i></div>
                         <div class="project-details">
@@ -400,7 +440,7 @@
                             <h3>Social Strategy &amp; Growth</h3>
                         </div>
                     </div>
-                    <div class="project-arrow"><i class="fas fa-arrow-right"></i></div>
+                    <span class="project-status-pill"><i class="fas fa-clock"></i> In Progress</span>
                 </div>
             </div>
         </section>
@@ -414,7 +454,25 @@
             </div>
 
             <div class="cert-grid">
-                <!-- 1. LinkedIn Advertising Fundamentals -->
+                <!-- 1. Meta Social Media Marketing (Coursera) -->
+                <div class="cert-card">
+                    <div class="cert-card-top-bar"></div>
+                    <div class="cert-card-body">
+                        <div class="cert-issuer-badge meta">
+                            <i class="fab fa-facebook"></i> Meta &bull; Coursera
+                        </div>
+                        <h4>Meta Social Media Marketing Certification</h4>
+                        <p class="cert-meta">Official Professional Program &bull; Strategy &amp; Meta Ads</p>
+                        <div class="cert-skills-tag">
+                            <span><i class="fas fa-tag"></i> Skills: Social Strategy &amp; Meta Ads</span>
+                        </div>
+                    </div>
+                    <a href="https://www.coursera.org/professional-certificates/facebook-social-media-marketing" target="_blank" rel="noopener noreferrer" class="cert-card-footer">
+                        <span>View program details</span> <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+
+                <!-- 2. LinkedIn Advertising Fundamentals -->
                 <div class="cert-card">
                     <div class="cert-card-top-bar"></div>
                     <div class="cert-card-body">
@@ -425,7 +483,7 @@
                         <p class="cert-meta">Issued Feb 2026 &bull; Expires Feb 2028</p>
                         <p class="cert-id">Credential ID: <code>5atiurf37mpr</code></p>
                     </div>
-                    <a href="https://verify.skilljar.com/c/5atiurf37mpr" target="_blank" class="cert-card-footer">
+                    <a href="https://verify.skilljar.com/c/5atiurf37mpr" target="_blank" rel="noopener noreferrer" class="cert-card-footer">
                         <span>Show credential</span> <i class="fas fa-external-link-alt"></i>
                     </a>
                 </div>
@@ -444,7 +502,7 @@
                             <span><i class="fas fa-tag"></i> Skill: Canva</span>
                         </div>
                     </div>
-                    <a href="https://canva.com/designschool/certification-award/c4e6546f-db80-42b3-bf3e-c0708281e8ff" target="_blank" class="cert-card-footer">
+                    <a href="https://canva.com/designschool/certification-award/c4e6546f-db80-42b3-bf3e-c0708281e8ff" target="_blank" rel="noopener noreferrer" class="cert-card-footer">
                         <span>Show credential</span> <i class="fas fa-external-link-alt"></i>
                     </a>
                 </div>
@@ -457,13 +515,13 @@
                             <i class="fab fa-hubspot"></i> HubSpot Academy
                         </div>
                         <h4>Digital Marketing Certification</h4>
-                        <p class="cert-meta">Issued Dec 2024 &bull; Expired Apr 2026</p>
+                        <p class="cert-meta">Completed Dec 2024</p>
                         <p class="cert-id">Credential ID: <code>6cc801f5d7b344aab530f435ee13ddfb</code></p>
                         <div class="cert-skills-tag">
                             <span><i class="fas fa-tag"></i> Skill: Digital Marketing</span>
                         </div>
                     </div>
-                    <a href="https://app.hubspot.com/academy/achievements/s2zh0smb/en/1/rupam-das/digital-marketing" target="_blank" class="cert-card-footer">
+                    <a href="https://app.hubspot.com/academy/achievements/s2zh0smb/en/1/rupam-das/digital-marketing" target="_blank" rel="noopener noreferrer" class="cert-card-footer">
                         <span>Show credential</span> <i class="fas fa-external-link-alt"></i>
                     </a>
                 </div>
@@ -482,7 +540,7 @@
                             <span><i class="fas fa-tag"></i> Skill: Spoken English</span>
                         </div>
                     </div>
-                    <a href="https://credentials.britishcouncil.org/586363e6-4d5f-447e-be67-db5840337448?key=86105768a67f3544ff2ff3bab2419244224c398a90820b7485e93d1a65c98bf7#acc.LXsz14Sw" target="_blank" class="cert-card-footer">
+                    <a href="https://credentials.britishcouncil.org/586363e6-4d5f-447e-be67-db5840337448?key=86105768a67f3544ff2ff3bab2419244224c398a90820b7485e93d1a65c98bf7#acc.LXsz14Sw" target="_blank" rel="noopener noreferrer" class="cert-card-footer">
                         <span>Show credential</span> <i class="fas fa-external-link-alt"></i>
                     </a>
                 </div>
@@ -501,7 +559,7 @@
                             <span><i class="fas fa-tag"></i> Skills: MS Excel & MS Word</span>
                         </div>
                     </div>
-                    <a href="https://edge.csit.pstu.ac.bd:4040/Cert/Verify/PSTUCSIT-00505613" target="_blank" class="cert-card-footer">
+                    <a href="https://edge.csit.pstu.ac.bd:4040/Cert/Verify/PSTUCSIT-00505613" target="_blank" rel="noopener noreferrer" class="cert-card-footer">
                         <span>Show credential</span> <i class="fas fa-external-link-alt"></i>
                     </a>
                 </div>
@@ -558,7 +616,7 @@
                                 <p>Select a convenient time slot on my calendar.</p>
                             </div>
                         </div>
-                        <a href="https://calendly.com/rupamdas/coffee-chat" target="_blank" class="btn-primary cal-card-btn" onclick="Calendly.initPopupWidget({url: 'https://calendly.com/rupamdas/coffee-chat?hide_landing_page_details=1&primary_color=f2a93b'});return false;">
+                        <a href="https://calendly.com/rupamdas/coffee-chat" target="_blank" rel="noopener noreferrer" class="btn-primary cal-card-btn" onclick="Calendly.initPopupWidget({url: 'https://calendly.com/rupamdas/coffee-chat?hide_landing_page_details=1&primary_color=f2a93b'});return false;">
                             <i class="fas fa-calendar-alt"></i> Select a Time Slot &rarr;
                         </a>
                     </div>
@@ -567,7 +625,7 @@
                 <div class="contact-right">
                     <div class="contact-grid-2col">
                         <!-- WhatsApp -->
-                        <a href="https://wa.me/8801715999862" target="_blank" class="contact-tile">
+                        <a href="https://wa.me/8801715999862" target="_blank" rel="noopener noreferrer" class="contact-tile">
                             <div class="contact-tile-icon"><i class="fab fa-whatsapp"></i></div>
                             <div class="contact-tile-text">
                                 <span>WhatsApp Direct</span>
@@ -585,7 +643,7 @@
                         </a>
 
                         <!-- LinkedIn -->
-                        <a href="https://www.linkedin.com/in/itsrupamdas/" target="_blank" class="contact-tile">
+                        <a href="https://www.linkedin.com/in/itsrupamdas/" target="_blank" rel="noopener noreferrer" class="contact-tile">
                             <div class="contact-tile-icon"><i class="fab fa-linkedin-in"></i></div>
                             <div class="contact-tile-text">
                                 <span>LinkedIn Profile</span>
@@ -594,7 +652,7 @@
                         </a>
 
                         <!-- Facebook -->
-                        <a href="https://www.facebook.com/consultwithrupam/" target="_blank" class="contact-tile">
+                        <a href="https://www.facebook.com/consultwithrupam/" target="_blank" rel="noopener noreferrer" class="contact-tile">
                             <div class="contact-tile-icon"><i class="fab fa-facebook-f"></i></div>
                             <div class="contact-tile-text">
                                 <span>Facebook Page</span>
@@ -607,9 +665,9 @@
                     <div class="contact-location-card">
                         <span><i class="fas fa-map-marker-alt"></i> Barishal, Bangladesh &bull; Available Globally</span>
                         <div class="social-pill-group">
-                            <a href="https://www.instagram.com/consultwithrupam/" target="_blank" class="social-pill-link" title="Instagram"><i class="fab fa-instagram"></i></a>
-                            <a href="https://www.facebook.com/consultwithrupam/" target="_blank" class="social-pill-link" title="Facebook"><i class="fab fa-facebook-f"></i></a>
-                            <a href="https://www.linkedin.com/in/itsrupamdas/" target="_blank" class="social-pill-link" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="https://www.instagram.com/consultwithrupam/" target="_blank" rel="noopener noreferrer" class="social-pill-link" title="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="https://www.facebook.com/consultwithrupam/" target="_blank" rel="noopener noreferrer" class="social-pill-link" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="https://www.linkedin.com/in/itsrupamdas/" target="_blank" rel="noopener noreferrer" class="social-pill-link" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
                         </div>
                     </div>
                 </div>
@@ -626,7 +684,7 @@
             <p>&copy; 2026 <strong>Rupam Das</strong>. All rights reserved.</p>
             <p>
                 <a href="client.html">Client & Business Services</a> &bull; 
-                Hosted on <a href="https://pages.github.com/" target="_blank">GitHub Pages</a> at <a href="https://itsrupamdas.github.io/">itsrupamdas.github.io</a>
+                Hosted on <a href="https://pages.github.com/" target="_blank" rel="noopener noreferrer">GitHub Pages</a> at <a href="https://itsrupamdas.github.io/">itsrupamdas.github.io</a>
             </p>
         </div>
     </footer>

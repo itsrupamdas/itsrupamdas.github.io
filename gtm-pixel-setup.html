@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GTM (Pixel setup) - Proof & Workflow | Rupam Das</title>
-    <meta name="description" content="Technical workflow, implementation breakdown, and verified proof for GTM (Pixel setup) by Rupam Das.">
+    <title>GTM (Pixel setup) - Capability &amp; Proof | Rupam Das</title>
+    <meta name="description" content="AI-era capability understanding and verified implementation proof for Google Tag Manager and Meta Pixel setup by Rupam Das.">
     <meta name="author" content="Rupam Das">
 
     <!-- Google Fonts: Inter -->
@@ -14,13 +14,25 @@
 
     <!-- Font Awesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
+
     <!-- Custom Brand Stylesheet (60-30-10 System) -->
     <link rel="stylesheet" href="style.css">
 
     <!-- Calendly Assets -->
     <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
     <script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
+
+    <!-- Favicon & Social Sharing (Open Graph / Twitter) -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://itsrupamdas.github.io/gtm-pixel-setup.html">
+    <meta property="og:title" content="GTM (Pixel setup) - Capability &amp; Proof | Rupam Das">
+    <meta property="og:description" content="AI-era capability understanding and verified implementation proof for Google Tag Manager and Meta Pixel setup by Rupam Das.">
+    <meta property="og:image" content="https://itsrupamdas.github.io/assets/og-preview.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="GTM (Pixel setup) - Capability &amp; Proof | Rupam Das">
+    <meta name="twitter:description" content="AI-era capability understanding and verified implementation proof for Google Tag Manager and Meta Pixel setup by Rupam Das.">
+    <meta name="twitter:image" content="https://itsrupamdas.github.io/assets/og-preview.png">
 </head>
 <body class="detail-page-body">
 
@@ -30,11 +42,11 @@
     <div class="top-mode-bar">
         <div class="container top-mode-container">
             <a href="index.html#skills" class="mode-switch-btn back-btn">
-                <i class="fas fa-arrow-left"></i> &larr; Back to Main Portfolio
+                <i class="fas fa-arrow-left"></i> Back to Main Portfolio
             </a>
             <div class="mode-badge">
                 <span class="dot"></span>
-                <span>Tool Verification</span>
+                <span>Tool Capability &amp; Proof</span>
             </div>
         </div>
     </div>
@@ -45,11 +57,11 @@
     <header class="detail-header">
         <div class="header-content container">
             <div class="detail-badge">
-                <i class="fas fa-tag"></i> Tool Verification
+                <i class="fas fa-tag"></i> Telemetry &amp; Signal Architecture &bull; Tool Showcase
             </div>
             <h1>GTM (Pixel setup)</h1>
             <p class="tagline">
-                Standard & custom event tracking, Meta Pixel architecture, and Conversions API (CAPI) implementation.
+                Event-driven Data Layer contracts, Consent Mode v2 governance, and deduplicated browser-plus-server signal pipelines.
             </p>
         </div>
     </header>
@@ -59,75 +71,197 @@
          ========================================================================== -->
     <main class="container detail-main-container">
 
-        <!-- Card 1: Overview & Methodology -->
+        <!-- Part 1: Core Features &amp; Understanding -->
         <div class="detail-card">
             <div class="detail-card-top-bar"></div>
             <div class="detail-card-header">
-                <h2><i class="fas fa-bullseye"></i> Overview & Core Application</h2>
+                <h2><i class="fas fa-brain"></i> Part 1: Core Features &amp; My Understanding</h2>
             </div>
             <div class="detail-card-body">
-                <p class="step-content" style="font-size: 1.02rem; color: var(--charcoal-secondary); line-height: 1.65;">
-                    I deploy Google Tag Manager (GTM) to establish robust, privacy-compliant tracking setups without hardcoding scripts into web templates. This ensures reliable attribution across iOS updates and browser cookie restrictions.
+                <p class="detail-section-intro">
+                    Anyone can paste a Meta Pixel snippet into a header or turn on a basic plugin. Real command of <strong>Google Tag Manager (GTM) &amp; Meta Pixel</strong> means building resilient, privacy-compliant measurement pipelines that never break on UI edits or double-count conversions.
                 </p>
-            </div>
-        </div>
 
-        <!-- Card 2: Step-by-Step Practical Workflow -->
-        <div class="detail-card">
-            <div class="detail-card-top-bar"></div>
-            <div class="detail-card-header">
-                <h2><i class="fas fa-sliders-h"></i> Step-by-Step Execution Workflow</h2>
-            </div>
-            <div class="detail-card-body">
-                <div class="detail-step-list">
-                    <div class="detail-step-item">
-                        <div class="step-num">1</div>
-                        <div class="step-content">
-                            <h3>Container Setup & Base Pixel Deployment</h3>
-                            <p>Setting up GTM web containers and deploying the Meta Pixel base code with PageView triggers across all site pages.</p>
+                <div class="feature-understanding-grid">
+                    <div class="feature-understanding-card">
+                        <div class="feature-card-head">
+                            <div class="feature-card-title">
+                                <span class="feature-icon-chip"><i class="fas fa-cubes"></i></span>
+                                <h4>GTM Container, Tags, Triggers &amp; Variables</h4>
+                            </div>
+                            <span class="feature-role-badge">Architecture</span>
                         </div>
-                    </div>                    <div class="detail-step-item">
-                        <div class="step-num">2</div>
-                        <div class="step-content">
-                            <h3>E-commerce Standard Events Tracking</h3>
-                            <p>Configuring triggers and variables for ViewContent, AddToCart, InitiateCheckout, and Purchase with dynamic value and currency parameters.</p>
+                        <p class="feature-what-desc"><strong>What it does:</strong> Separates what data is sent (Tags), when it fires (Triggers), and which dynamic values are captured (Variables) inside a versioned, publishable container.</p>
+                        <div class="feature-thinking-box">
+                            <span class="feature-thinking-label"><i class="fas fa-lightbulb"></i> My Thinking &amp; Understanding</span>
+                            <p>Never bind conversion triggers to CSS classes or button text—one theme update or wording tweak silently breaks tracking. Decoupling measurement logic inside GTM keeps every tag modular, version-controlled, and safe to roll back.</p>
                         </div>
-                    </div>                    <div class="detail-step-item">
-                        <div class="step-num">3</div>
-                        <div class="step-content">
-                            <h3>Lead Generation & Custom Conversion Triggers</h3>
-                            <p>Tracking custom form submissions, WhatsApp click triggers, phone call clicks, and button interactions using CSS selectors and custom events.</p>
+                        <div class="step-sub-pills">
+                            <span><strong>Modular Logic:</strong> Tags, Triggers &amp; Variables</span>
+                            <span><strong>Version Control:</strong> Safe workspaces &amp; rollback history</span>
                         </div>
-                    </div>                    <div class="detail-step-item">
-                        <div class="step-num">4</div>
-                        <div class="step-content">
-                            <h3>Conversions API (CAPI) Server-Side Bridge</h3>
-                            <p>Integrating Meta Conversions API to ensure accurate event deduplication, high Event Quality Match scores (8.0+), and resilient signal recovery.</p>
+                    </div>
+
+                    <div class="feature-understanding-card">
+                        <div class="feature-card-head">
+                            <div class="feature-card-title">
+                                <span class="feature-icon-chip"><i class="fas fa-database"></i></span>
+                                <h4>Data Layer (window.dataLayer &amp; dataLayer.push)</h4>
+                            </div>
+                            <span class="feature-role-badge">Signal Contract</span>
+                        </div>
+                        <p class="feature-what-desc"><strong>What it does:</strong> A standardized JavaScript queue that passes structured e-commerce and lead payloads (event name, value, currency, content_ids) from the website to GTM.</p>
+                        <div class="feature-thinking-box">
+                            <span class="feature-thinking-label"><i class="fas fa-lightbulb"></i> My Thinking &amp; Understanding</span>
+                            <p>AI bidding models need exact purchase values and product IDs to optimize for revenue rather than empty conversions. Pushing clean, typed objects into the Data Layer guarantees GTM reads accurate cart and order data regardless of visual layout changes.</p>
+                        </div>
+                        <div class="step-sub-pills">
+                            <span><strong>Structured Payloads:</strong> event, value, currency, content_ids</span>
+                            <span><strong>Zero Fragility:</strong> Immune to frontend CSS/HTML redesigns</span>
+                        </div>
+                    </div>
+
+                    <div class="feature-understanding-card">
+                        <div class="feature-card-head">
+                            <div class="feature-card-title">
+                                <span class="feature-icon-chip"><i class="fas fa-shield-alt"></i></span>
+                                <h4>Consent Mode v2 &amp; Consent Initialization</h4>
+                            </div>
+                            <span class="feature-role-badge">Privacy Governance</span>
+                        </div>
+                        <p class="feature-what-desc"><strong>What it does:</strong> Controls four consent signals—ad_storage, analytics_storage, ad_user_data, and ad_personalization—via default states fired at Consent Initialization before other tags load.</p>
+                        <div class="feature-thinking-box">
+                            <span class="feature-thinking-label"><i class="fas fa-lightbulb"></i> My Thinking &amp; Understanding</span>
+                            <p>In a privacy-first era, firing tags without consent violates compliance, while blocking everything blindly destroys modeling. Wiring Consent Mode v2 at Consent Initialization ensures tags respect user choice while preserving eligibility for cookieless pings and conversion modeling.</p>
+                        </div>
+                        <div class="step-sub-pills">
+                            <span><strong>4 Parameters:</strong> ad_storage, analytics_storage, ad_user_data, ad_personalization</span>
+                            <span><strong>Timing:</strong> Consent Initialization fires before tracking tags</span>
+                        </div>
+                    </div>
+
+                    <div class="feature-understanding-card">
+                        <div class="feature-card-head">
+                            <div class="feature-card-title">
+                                <span class="feature-icon-chip"><i class="fas fa-code"></i></span>
+                                <h4>Meta Pixel Standard vs. Custom Events</h4>
+                            </div>
+                            <span class="feature-role-badge">Taxonomy</span>
+                        </div>
+                        <p class="feature-what-desc"><strong>What it does:</strong> Standard events (fbq('track') for PageView, ViewContent, AddToCart, InitiateCheckout, Purchase) map natively to Meta's optimization models, while Custom events (fbq('trackCustom')) capture bespoke actions.</p>
+                        <div class="feature-thinking-box">
+                            <span class="feature-thinking-label"><i class="fas fa-lightbulb"></i> My Thinking &amp; Understanding</span>
+                            <p>Using Custom events for standard e-commerce steps deprives Meta's delivery models of pre-trained funnel understanding. I strictly use Standard Events with dynamic parameters for core funnel actions and reserve Custom Events for niche micro-behaviors.</p>
+                        </div>
+                        <div class="step-sub-pills">
+                            <span><strong>Standard Events:</strong> PageView, ViewContent, AddToCart, InitiateCheckout, Purchase</span>
+                            <span><strong>Custom Events:</strong> Bespoke actions via fbq('trackCustom')</span>
+                        </div>
+                    </div>
+
+                    <div class="feature-understanding-card">
+                        <div class="feature-card-head">
+                            <div class="feature-card-title">
+                                <span class="feature-icon-chip"><i class="fas fa-server"></i></span>
+                                <h4>Conversions API (CAPI), Deduplication &amp; EMQ</h4>
+                            </div>
+                            <span class="feature-role-badge">Signal Resilience</span>
+                        </div>
+                        <p class="feature-what-desc"><strong>What it does:</strong> Pairs browser Pixel events with server-side CAPI payloads using matching event_name and eventID / event_id keys, plus unhashed fbp/fbc cookies and hashed PII to lift Event Match Quality (EMQ).</p>
+                        <div class="feature-thinking-box">
+                            <span class="feature-thinking-label"><i class="fas fa-lightbulb"></i> My Thinking &amp; Understanding</span>
+                            <p>Browser-only Pixels lose events to iOS restrictions and ad blockers, but naive Pixel + CAPI setups double-count every order. Passing exact eventID (browser) and event_id (server) parity within 48 hours—and keeping fbp/fbc unhashed—prevents 2x inflation while lifting EMQ.</p>
+                        </div>
+                        <div class="step-sub-pills">
+                            <span><strong>Deduplication:</strong> Browser eventID = Server event_id parity</span>
+                            <span><strong>EMQ Hygiene:</strong> Unhashed fbp/fbc + SHA-256 hashed PII</span>
+                        </div>
+                    </div>
+
+                    <div class="feature-understanding-card">
+                        <div class="feature-card-head">
+                            <div class="feature-card-title">
+                                <span class="feature-icon-chip"><i class="fas fa-bug"></i></span>
+                                <h4>Tag Assistant Preview &amp; Domain Verification</h4>
+                            </div>
+                            <span class="feature-role-badge">QA &amp; Brand Safety</span>
+                        </div>
+                        <p class="feature-what-desc"><strong>What it does:</strong> Tag Assistant streams live fired/blocked tags and Data Layer snapshots before publishing; Domain Verification secures link-editing permissions and brand safety in Meta Business Settings.</p>
+                        <div class="feature-thinking-box">
+                            <span class="feature-thinking-label"><i class="fas fa-lightbulb"></i> My Thinking &amp; Understanding</span>
+                            <p>I never publish a container without inspecting the exact Data Layer state and trigger pass/fail reasons in Tag Assistant, followed by Meta Events Manager Test Events. Also, knowing Meta retired the old 8-event AEM priority tab prevents wasting time on outdated tutorials while still keeping Domain Verification active for link control.</p>
+                        </div>
+                        <div class="step-sub-pills">
+                            <span><strong>Deterministic QA:</strong> Tag Assistant + Meta Test Events</span>
+                            <span><strong>AEM &amp; Domains:</strong> Domain Verification for link-editing control</span>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
 
-        <!-- Card 3: Verified Evidence & Related Case Studies -->
+        <!-- Part 2: Proof -->
         <div class="detail-card">
             <div class="detail-card-top-bar"></div>
             <div class="detail-card-header">
-                <h2><i class="fas fa-certificate"></i> Verified Evidence & Case Study Proof</h2>
+                <h2><i class="fas fa-certificate"></i> Part 2: Proof &amp; Real-World Execution</h2>
             </div>
             <div class="detail-card-body">
+                <div class="proof-slot-frame" id="proof-pixel-tracking">
+                    <div class="proof-slot-bar">
+                        <span><i class="fas fa-tag"></i> Raw Tracking Proof: GTM Container, Tag Assistant, Events Manager &amp; 96.4% Catalog Match</span>
+                        <span class="proof-slot-badge proof-slot-badge-verified"><i class="fas fa-arrows-alt-h"></i> Scroll Raw Proof &rarr;</span>
+                    </div>
+                    <div class="proof-scroll-strip" aria-label="GTM and Meta Pixel Setup Walkthrough Video and Verification Screenshots">
+                        <div class="proof-raw-item">
+                            <video controls playsinline preload="metadata" poster="assets/pet-shop/pixel_proof_walkthrough_poster.jpg" aria-label="Edited 6-Step GTM, Meta Pixel and Catalog Setup Walkthrough Video">
+                                <source src="assets/pet-shop/pixel_proof_walkthrough.mp4" type="video/mp4">
+                            </video>
+                            <span class="proof-raw-tag">6-Step Pixel &amp; Catalog Setup (Video)</span>
+                        </div>
+                        <a href="assets/pet-shop/pixel_ss_gtm_tags.png" target="_blank" rel="noopener noreferrer" class="proof-raw-item" title="GTM Meta Pixel Tags (PageView, ViewContent, AddToCart, InitiateCheckout, Purchase)">
+                            <img src="assets/pet-shop/pixel_ss_gtm_tags.png" alt="GTM Meta Pixel Funnel Tags Configuration" loading="lazy">
+                            <span class="proof-raw-tag">GTM: 5 Funnel Tags</span>
+                        </a>
+                        <a href="assets/pet-shop/pixel_ss_tag_assistant.png" target="_blank" rel="noopener noreferrer" class="proof-raw-item" title="Google Tag Assistant Connected to Live Pet Shop Storefront">
+                            <img src="assets/pet-shop/pixel_ss_tag_assistant.png" alt="Google Tag Assistant Connected Verification" loading="lazy">
+                            <span class="proof-raw-tag">Tag Assistant Connected</span>
+                        </a>
+                        <a href="assets/pet-shop/pixel_ss_live_validator.png" target="_blank" rel="noopener noreferrer" class="proof-raw-item" title="Live Website Meta Pixel &amp; Microdata Validator">
+                            <img src="assets/pet-shop/pixel_ss_live_validator.png" alt="Live Website Meta Pixel Validator" loading="lazy">
+                            <span class="proof-raw-tag">Live Pixel Validator</span>
+                        </a>
+                        <a href="assets/pet-shop/pixel_ss_events_manager.png" target="_blank" rel="noopener noreferrer" class="proof-raw-item" title="Meta Events Manager Active Funnel Events">
+                            <img src="assets/pet-shop/pixel_ss_events_manager.png" alt="Meta Events Manager Active Events Overview" loading="lazy">
+                            <span class="proof-raw-tag">Events Manager (All Events)</span>
+                        </a>
+                        <a href="assets/pet-shop/pixel_ss_catalog_match.png" target="_blank" rel="noopener noreferrer" class="proof-raw-item" title="Commerce Manager 96.4% Catalog Match Rate">
+                            <img src="assets/pet-shop/pixel_ss_catalog_match.png" alt="Commerce Manager 96.4% Catalog Match Rate" loading="lazy">
+                            <span class="proof-raw-tag">Catalog Match: 96.4%</span>
+                        </a>
+                    </div>
+                </div>
+
                 <div class="detail-evidence-grid">
-                    <a href="index.html#projects" class="detail-evidence-card">
-                        <span class="evidence-tag">Practical Projects &rarr;</span>
+                    <a href="case-study-pet-shop.html#proof-pixel-tracking" class="detail-evidence-card">
+                        <span class="evidence-tag">Case Study 01 &rarr;</span>
                         <div class="evidence-title">
                             <i class="fas fa-code-branch"></i>
-                            <span>E-commerce & Lead Tracking Setup</span>
+                            <span>Pet Shop &bull; GTM, Pixel &amp; 96.4% Catalog Sync Proof</span>
                         </div>
-                    </a>                    <a href="index.html#certifications" class="detail-evidence-card">
-                        <span class="evidence-tag">Verified Cert &rarr;</span>
+                    </a>
+                    <a href="meta-ads-manager.html" class="detail-evidence-card">
+                        <span class="evidence-tag">Connected Tool &rarr;</span>
                         <div class="evidence-title">
-                            <i class="fab fa-hubspot"></i>
-                            <span>HubSpot Digital Marketing Certification</span>
+                            <i class="fab fa-facebook-f"></i>
+                            <span>Meta Ads Manager &bull; Catalog &amp; Conversion Campaigns</span>
+                        </div>
+                    </a>
+                    <a href="ga4.html" class="detail-evidence-card">
+                        <span class="evidence-tag">Connected Tool &rarr;</span>
+                        <div class="evidence-title">
+                            <i class="fas fa-chart-line"></i>
+                            <span>GA4 &bull; Event Schema &amp; Attribution Analytics</span>
                         </div>
                     </a>
                 </div>
@@ -142,11 +276,11 @@
                 <p>Schedule a quick 15-minute intro call to discuss your growth goals or marketing operations.</p>
             </div>
             <div class="proof-cta-actions">
-                <a href="https://calendly.com/rupamdas/coffee-chat" target="_blank" class="btn-primary" onclick="Calendly.initPopupWidget({url: 'https://calendly.com/rupamdas/coffee-chat?hide_landing_page_details=1&primary_color=f2a93b'});return false;">
+                <a href="https://calendly.com/rupamdas/coffee-chat" target="_blank" rel="noopener noreferrer" class="btn-primary" onclick="Calendly.initPopupWidget({url: 'https://calendly.com/rupamdas/coffee-chat?hide_landing_page_details=1&primary_color=f2a93b'});return false;">
                     <i class="fas fa-calendar-alt"></i> Schedule an Intro Call (15 Min)
                 </a>
                 <a href="index.html#skills" class="btn-secondary">
-                    <i class="fas fa-arrow-left"></i> Return to Skills & Tools
+                    <i class="fas fa-arrow-left"></i> Return to Skills &amp; Tools
                 </a>
             </div>
         </div>
@@ -160,12 +294,23 @@
         <div class="container">
             <p>&copy; 2026 <strong>Rupam Das</strong>. All rights reserved.</p>
             <p>
-                <a href="index.html">Main Portfolio</a> &bull; 
-                <a href="client.html">Client Services</a> &bull; 
-                Hosted on <a href="https://pages.github.com/" target="_blank">GitHub Pages</a> at <a href="https://itsrupamdas.github.io/">itsrupamdas.github.io</a>
+                <a href="index.html">Main Portfolio</a> &bull;
+                <a href="client.html">Client Services</a> &bull;
+                Hosted on <a href="https://pages.github.com/" target="_blank" rel="noopener noreferrer">GitHub Pages</a> at <a href="https://itsrupamdas.github.io/">itsrupamdas.github.io</a>
             </p>
         </div>
     </footer>
 
+    <script>
+        document.querySelectorAll('video').forEach(function(vid) {
+            vid.addEventListener('play', function() {
+                document.querySelectorAll('video').forEach(function(other) {
+                    if (other !== vid && !other.paused) {
+                        other.pause();
+                    }
+                });
+            });
+        });
+    </script>
 </body>
 </html>
