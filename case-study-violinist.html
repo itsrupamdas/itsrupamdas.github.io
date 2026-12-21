@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Acquisition via Social Media | Case Study - Rupam Das</title>
+    <meta name="description" content="Case Study 03: Turning an independent violinist's social media into a trust-backed course enrollment funnel — closing 3 paying students (৳6,000 revenue) on a $5, 3-day Meta Ads pilot plus automated cross-platform publishing.">
+    <meta name="author" content="Rupam Das">
+
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom Brand Stylesheet (60-30-10 System) -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .cs-hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 6px 14px;
+            border-radius: var(--radius-full);
+            background: rgba(230, 92, 0, 0.12);
+            color: var(--amber-dark);
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 12px;
+        }
+
+        /* Execution Pillar + Proof Slot Layout */
+        .pillar-block {
+            background: var(--bg-canvas);
+            border: 1px solid var(--border-subtle);
+            border-radius: var(--radius-md);
+            padding: 22px 24px;
+            margin-bottom: 22px;
+        }
+
+        .pillar-block:last-child {
+            margin-bottom: 0;
+        }
+
+        .pillar-header {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 14px;
+            flex-wrap: wrap;
+            margin-bottom: 12px;
+        }
+
+        .pillar-title-group {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .pillar-num {
+            width: 32px;
+            height: 32px;
+            border-radius: var(--radius-full);
+            background: var(--charcoal);
+            color: var(--amber);
+            font-weight: 800;
+            font-size: 0.88rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .pillar-title-group h4 {
+            font-size: 1.08rem;
+            font-weight: 800;
+            color: var(--charcoal);
+            margin: 0;
+        }
+
+        .pillar-tag {
+            background: rgba(230, 92, 0, 0.12);
+            color: var(--amber-dark);
+            font-size: 0.74rem;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: var(--radius-full);
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+        }
+
+        .pillar-bullets {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 16px 0;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .pillar-bullets li {
+            position: relative;
+            padding-left: 22px;
+            font-size: 0.91rem;
+            color: var(--charcoal-secondary);
+            line-height: 1.55;
+        }
+
+        .pillar-bullets li i {
+            position: absolute;
+            left: 0;
+            top: 4px;
+            color: var(--amber);
+            font-size: 0.85rem;
+        }
+
+        /* Compact Pilot Highlights Strip inside Segment 03 */
+        .pilot-kpi-strip {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 10px;
+            margin: 0 0 16px 0;
+        }
+
+        .pilot-kpi-chip {
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-top: 3px solid var(--amber);
+            border-radius: var(--radius-sm);
+            padding: 10px 12px;
+            text-align: center;
+        }
+
+        .pilot-kpi-chip strong {
+            display: block;
+            font-size: 1.15rem;
+            font-weight: 800;
+            color: var(--charcoal);
+            line-height: 1.2;
+        }
+
+        .pilot-kpi-chip span {
+            display: block;
+            font-size: 0.74rem;
+            color: var(--charcoal-muted);
+            font-weight: 600;
+            margin-top: 3px;
+            text-transform: uppercase;
+            letter-spacing: 0.3px;
+        }
+
+        @media (max-width: 768px) {
+            .pillar-block {
+                padding: 16px 14px;
+            }
+        }
+    </style>
+
+    <!-- Favicon & Social Sharing (Open Graph / Twitter) -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://itsrupamdas.github.io/case-study-violinist.html">
+    <meta property="og:title" content="Student Acquisition via Social Media | Case Study - Rupam Das">
+    <meta property="og:description" content="Case Study 03: Turning an independent violinist's social media into a trust-backed course enrollment funnel — closing 3 paying students (৳6,000 revenue) on a $5, 3-day Meta Ads pilot plus automated cross-platform publishing.">
+    <meta property="og:image" content="https://itsrupamdas.github.io/assets/og-preview.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Student Acquisition via Social Media | Case Study - Rupam Das">
+    <meta name="twitter:description" content="Case Study 03: Turning an independent violinist's social media into a trust-backed course enrollment funnel — closing 3 paying students (৳6,000 revenue) on a $5, 3-day Meta Ads pilot plus automated cross-platform publishing.">
+    <meta name="twitter:image" content="https://itsrupamdas.github.io/assets/og-preview.png">
+</head>
+<body class="detail-page-body">
+
+    <!-- Top Sticky Return Bar -->
+    <div class="detail-navigation-bar">
+        <div class="container detail-nav-container">
+            <a href="index.html#projects" class="btn-back-portfolio">
+                <i class="fas fa-arrow-left"></i> Back to Projects
+            </a>
+            <span class="detail-nav-badge"><i class="fas fa-graduation-cap"></i> Case Study 03 &bull; Violinist</span>
+        </div>
+    </div>
+
+    <!-- Header Section -->
+    <header class="detail-header container">
+        <div class="cs-hero-badge">
+            <i class="fas fa-graduation-cap"></i> Case Study 03 &bull; Violinist &amp; Music Educator
+        </div>
+        <h1 class="detail-hero-title">Student Acquisition via Social Media</h1>
+        <p class="detail-hero-subtitle">
+            Turning an independent violinist's social presence into a trust-backed course enrollment funnel &mdash; closing 3 paying students (৳6,000 revenue) on a $5, 3-day Meta Ads pilot alongside multi-platform publishing automation.
+        </p>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="container detail-main-content">
+
+        <!-- 1. The Challenge & 2-Step Strategy -->
+        <section class="detail-card">
+            <div class="detail-card-header">
+                <i class="fas fa-bullseye card-icon"></i>
+                <h3>1. The Challenge &amp; 2-Step Strategy</h3>
+            </div>
+            <div class="detail-card-body">
+                <p class="paragraph-lead">
+                    The client is an independent violinist launching a <strong>৳2,000</strong> beginner violin course, but lacked professional social media positioning, page credibility, and time to post consistently across multiple platforms.
+                </p>
+                <div class="problem-solution-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin-top: 14px;">
+                    <div style="background: var(--bg-subtle); padding: 16px 18px; border-radius: var(--radius-sm); border-left: 4px solid #ef4444;">
+                        <h4 style="font-size: 0.96rem; color: var(--charcoal); margin-bottom: 6px;"><i class="fas fa-times-circle" style="color: #ef4444;"></i> Starting Bottlenecks</h4>
+                        <ul style="font-size: 0.88rem; color: var(--charcoal-secondary); padding-left: 18px; line-height: 1.55; margin: 0;">
+                            <li><strong>Low Cold-Traffic Trust:</strong> Running paid course ads from a small, unpolished page makes prospective students hesitate before paying ৳2,000.</li>
+                            <li><strong>No Content Direction or System:</strong> Unstructured social profiles and manual cross-posting slowed down consistent audience growth.</li>
+                        </ul>
+                    </div>
+                    <div style="background: var(--bg-subtle); padding: 16px 18px; border-radius: var(--radius-sm); border-left: 4px solid var(--amber);">
+                        <h4 style="font-size: 0.96rem; color: var(--charcoal); margin-bottom: 6px;"><i class="fas fa-check-circle" style="color: var(--amber);"></i> 2-Step Trust-First Approach</h4>
+                        <ul style="font-size: 0.88rem; color: var(--charcoal-secondary); padding-left: 18px; line-height: 1.55; margin: 0;">
+                            <li><strong>Step 1 &mdash; Build Credibility First:</strong> Professionally set up every social channel, supply targeted content ideas, and warm up the page with a Meta follower campaign.</li>
+                            <li><strong>Step 2 &mdash; Enroll &amp; Automate:</strong> Run a lean Meta Ads pilot for the ৳2,000 course and automate platform-adapted posting across all channels.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Client-Specific Execution & Outcomes (Segment-Wise) -->
+        <section class="detail-card">
+            <div class="detail-card-header">
+                <i class="fas fa-layer-group card-icon"></i>
+                <h3>2. What Was Delivered (Segment-Wise Outcomes &amp; Proof)</h3>
+            </div>
+            <div class="detail-card-body">
+
+                <!-- Segment 01: Professional Social Media Setup & Content Ideas -->
+                <div class="pillar-block">
+                    <div class="pillar-header">
+                        <div class="pillar-title-group">
+                            <span class="pillar-num">01</span>
+                            <h4>Professional Social Media Setup &amp; Content Strategy</h4>
+                        </div>
+                        <span class="pillar-tag">Profile Setup &bull; Content Ideas</span>
+                    </div>
+                    <ul class="pillar-bullets">
+                        <li><i class="fas fa-check"></i> <strong>Multi-Channel Profile Setup:</strong> Professionally optimized and aligned all social media profiles (positioning bios, visual identity, highlights, and clear student inquiry touchpoints) to establish authority as a violin educator.</li>
+                        <li><i class="fas fa-check"></i> <strong>Learner-Focused Content Ideas:</strong> Delivered practical, engagement-driven content concepts tailored to aspiring violin students so the page consistently attracts the right audience organically.</li>
+                    </ul>
+
+                    <!-- Proof Slot 01 -->
+                    <div class="proof-slot-frame" id="proof-violin-setup">
+                        <div class="proof-slot-bar">
+                            <span><i class="fas fa-user-check"></i> Proof 01: Social Profile Setup &amp; Content Strategy</span>
+                            <span class="proof-slot-badge">Proof Slot Ready</span>
+                        </div>
+                        <div class="proof-slot-body">
+                            <i class="fas fa-images"></i>
+                            <strong>Verification Slot: Optimized Social Profiles &amp; Content Plan</strong>
+                            <p>Raw screenshots or screen recording of the professionally set up social media profiles and content ideas will be embedded here.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Segment 02: Page Credibility (Meta Follower Campaign) -->
+                <div class="pillar-block">
+                    <div class="pillar-header">
+                        <div class="pillar-title-group">
+                            <span class="pillar-num">02</span>
+                            <h4>Page Credibility &amp; Trust Foundation (Meta Follower Campaign)</h4>
+                        </div>
+                        <span class="pillar-tag">Pre-Launch Trust &bull; Meta Ads</span>
+                    </div>
+                    <ul class="pillar-bullets">
+                        <li><i class="fas fa-check"></i> <strong>Credibility Before Selling:</strong> Deliberately ran a targeted Meta Follower campaign <em>before</em> launching paid course ads &mdash; ensuring prospective learners saw an active, credible page when evaluating the instructor.</li>
+                        <li><i class="fas fa-check"></i> <strong>Warmed Niche Audience:</strong> Built a focused base of music-interested followers to strengthen social proof and lower acquisition friction for the upcoming course promotion.</li>
+                    </ul>
+
+                    <!-- Proof Slot 02 -->
+                    <div class="proof-slot-frame" id="proof-violin-followers">
+                        <div class="proof-slot-bar">
+                            <span><i class="fas fa-users"></i> Proof 02: Meta Follower Campaign &amp; Page Credibility Growth</span>
+                            <span class="proof-slot-badge">Proof Slot Ready</span>
+                        </div>
+                        <div class="proof-slot-body">
+                            <i class="fas fa-chart-line"></i>
+                            <strong>Verification Slot: Follower Campaign &amp; Page Insights</strong>
+                            <p>Raw Ads Manager screenshot or short recording verifying the pre-launch follower campaign and audience growth will be embedded here.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Segment 03: Course Enrollment Pilot (Meta Ads) -->
+                <div class="pillar-block">
+                    <div class="pillar-header">
+                        <div class="pillar-title-group">
+                            <span class="pillar-num">03</span>
+                            <h4>Violin Course Enrollment Campaign (Meta Ads Pilot)</h4>
+                        </div>
+                        <span class="pillar-tag">$5 Spend &bull; 3 Days &bull; 3 Students</span>
+                    </div>
+
+                    <div class="pilot-kpi-strip">
+                        <div class="pilot-kpi-chip">
+                            <strong>$5 / 3 Days</strong>
+                            <span>Pilot Ad Budget</span>
+                        </div>
+                        <div class="pilot-kpi-chip">
+                            <strong>3 / 5 Target</strong>
+                            <span>Students Enrolled</span>
+                        </div>
+                        <div class="pilot-kpi-chip">
+                            <strong>৳2,000</strong>
+                            <span>Course Fee</span>
+                        </div>
+                        <div class="pilot-kpi-chip">
+                            <strong>৳6,000 (~10x)</strong>
+                            <span>Tuition Revenue</span>
+                        </div>
+                    </div>
+
+                    <ul class="pillar-bullets">
+                        <li><i class="fas fa-check"></i> <strong>Lean 72-Hour Validation Pilot:</strong> Launched a focused Meta Ads campaign promoting the <strong>৳2,000 violin course</strong> on a micro test budget of <strong>$5 across 3 days</strong> (~৳600 total spend).</li>
+                        <li><i class="fas fa-check"></i> <strong>Transparent ROI Result:</strong> Closed <strong>3 paying students</strong> against an initial 5-student pilot goal &mdash; generating <strong>৳6,000 in course revenue</strong> (~$1.67 per enrolled student) and validating profitable demand before scaling.</li>
+                    </ul>
+
+                    <!-- Proof Slot 03 -->
+                    <div class="proof-slot-frame" id="proof-violin-course-ads">
+                        <div class="proof-slot-bar">
+                            <span><i class="fas fa-bullhorn"></i> Proof 03: Meta Ads Manager &mdash; 3-Day Course Enrollment Campaign</span>
+                            <span class="proof-slot-badge">Proof Slot Ready</span>
+                        </div>
+                        <div class="proof-slot-body">
+                            <i class="fas fa-ad"></i>
+                            <strong>Verification Slot: Course Ad Setup &amp; Pilot Results</strong>
+                            <p>Raw Meta Ads Manager screenshot or screen recording verifying the $5 / 3-day course ad setup and results will be embedded here.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Segment 04: Multi-Platform Content Publishing Automation -->
+                <div class="pillar-block">
+                    <div class="pillar-header">
+                        <div class="pillar-title-group">
+                            <span class="pillar-num">04</span>
+                            <h4>Multi-Platform Content Publishing Automation</h4>
+                        </div>
+                        <span class="pillar-tag">Platform-Adapted Automation</span>
+                    </div>
+                    <ul class="pillar-bullets">
+                        <li><i class="fas fa-check"></i> <strong>Automated Cross-Platform Uploads:</strong> Engineered a publishing automation pipeline that automatically distributes new content across all of the client's social media channels without manual re-uploading.</li>
+                        <li><i class="fas fa-check"></i> <strong>Platform-Native Formatting:</strong> Built the workflow to adapt caption style and presentation per platform automatically &mdash; keeping every channel active while saving the artist hours every week.</li>
+                    </ul>
+
+                    <!-- Proof Slot 04 -->
+                    <div class="proof-slot-frame" id="proof-violin-automation">
+                        <div class="proof-slot-bar">
+                            <span><i class="fas fa-robot"></i> Proof 04: Multi-Platform Content Automation Workflow</span>
+                            <span class="proof-slot-badge">Proof Slot Ready</span>
+                        </div>
+                        <div class="proof-slot-body">
+                            <i class="fas fa-project-diagram"></i>
+                            <strong>Verification Slot: Automated Publishing Pipeline</strong>
+                            <p>Screen recording or workflow screenshot demonstrating automatic platform-adapted publishing across social channels will be embedded here.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Bottom Navigation Bar -->
+        <div class="detail-navigation-bar">
+            <a href="index.html#projects" class="btn-back-portfolio">
+                <i class="fas fa-arrow-left"></i> Back to All Projects
+            </a>
+            <a href="client.html#audit" class="btn btn-primary" style="padding: 10px 22px; font-size: 0.9rem;">
+                <i class="fas fa-calendar-check"></i> Request a Free Growth Audit
+            </a>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 <strong>Rupam Das</strong> &bull; Digital Marketing &amp; Meta Ads Specialist</p>
+            <p><a href="index.html">Main Portfolio</a> &bull; <a href="client.html">Client Services</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>
